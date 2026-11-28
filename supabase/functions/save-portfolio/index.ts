@@ -160,7 +160,7 @@ Deno.serve(async (request) => {
     }
   }
 
-  const repo = 'muhammadanwarabbas2899-tech/team-portfolio';
+  const repo = 'amratkum654-wq/sixora-technologies';
   const path = 'data/portfolio.json';
   const current = await fetch(`https://api.github.com/repos/${repo}/contents/${path}?ref=main`, {
     headers: {

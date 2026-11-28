@@ -1,0 +1,222 @@
+{
+  "members": [
+    {
+      "slug": "anwar-abbas",
+      "name": "Anwar Abbas",
+      "role": "CEO · Front-End Developer · Digital Creator",
+      "group": "Leadership & Development",
+      "bio": "Leads the team and contributes to planning, website creation, digital content and project development. Enjoys turning ideas into practical online experiences.",
+      "profileSummary": "I help shape Sixora’s direction and bring ideas into a practical digital form, from planning and front-end development to creative content.",
+      "profilePath": "/team/anwar-abbas.html",
+      "avatarClass": "avatar-1",
+      "avatarHasPhoto": true,
+      "sortOrder": 1,
+      "published": true,
+      "skillGroups": [
+        {
+          "title": "Development skills",
+          "items": [
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "Responsive Design",
+            "Front-End Development"
+          ]
+        },
+        {
+          "title": "Creative & personal skills",
+          "items": [
+            "Photography",
+            "VN Video Editing",
+            "Content Creation",
+            "Forex Trading",
+            "Market Analysis",
+            "Team Leadership",
+            "Communication",
+            "Problem-Solving"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ghulam-jaffar-sadiq",
+      "name": "Ghulam Jaffar Sadiq",
+      "role": "UI & CSS Designer",
+      "group": "Design",
+      "bio": "Focuses on building clean, consistent interfaces and improving how users interact with websites.",
+      "profileSummary": "I focus on styling, layout and visual consistency, turning interface ideas into clear and responsive website experiences.",
+      "profilePath": "/team/ghulam-jaffar-sadiq.html",
+      "avatarClass": "avatar-2",
+      "avatarHasPhoto": true,
+      "sortOrder": 2,
+      "published": true,
+      "skillGroups": [
+        {
+          "title": "Areas of focus",
+          "items": [
+            "CSS",
+            "UI Styling",
+            "Responsive Layouts",
+            "Typography",
+            "Visual Consistency",
+            "Design Implementation"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "amrat-kumar",
+      "name": "Amrat Kumar",
+      "role": "Backend Developer",
+      "group": "Engineering",
+      "bio": "Focuses on the behind-the-scenes logic and data systems that power digital products.",
+      "profileSummary": "I focus on the systems behind digital products, including server-side logic, data handling and the connections that make an application work.",
+      "profilePath": "/team/amrat-kumar.html",
+      "avatarClass": "avatar-3",
+      "avatarHasPhoto": false,
+      "sortOrder": 3,
+      "published": true,
+      "skillGroups": [
+        {
+          "title": "Areas of focus",
+          "items": [
+            "Server-Side Logic",
+            "API Concepts",
+            "Database Fundamentals",
+            "Data Handling",
+            "Backend Integration",
+            "Debugging"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "muhammad-idrees",
+      "name": "Muhammad Idrees",
+      "role": "AI & Bot Development",
+      "group": "Intelligence",
+      "bio": "Focuses on exploring intelligent tools, chatbot experiences and task automation.",
+      "profileSummary": "I explore AI-powered tools, chatbot experiences and automation workflows that can make everyday tasks easier.",
+      "profilePath": "/team/muhammad-idrees.html",
+      "avatarClass": "avatar-4",
+      "avatarHasPhoto": false,
+      "sortOrder": 4,
+      "published": true,
+      "skillGroups": [
+        {
+          "title": "Areas of focus",
+          "items": [
+            "AI Tools",
+            "Chatbot Concepts",
+            "Prompt Design",
+            "Automation Ideas",
+            "Bot Workflows",
+            "Problem-Solving"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "mahesh-kumar",
+      "name": "Mahesh Kumar",
+      "role": "Video Editor & Project Operations",
+      "group": "Media",
+      "bio": "Focuses on shaping video content and helping coordinate the team’s project workflow.",
+      "profileSummary": "I focus on video editing, visual storytelling and keeping creative projects organised from preparation to delivery.",
+      "profilePath": "/team/mahesh-kumar.html",
+      "avatarClass": "avatar-5",
+      "avatarHasPhoto": true,
+      "sortOrder": 5,
+      "published": true,
+      "skillGroups": [
+        {
+          "title": "Areas of focus",
+          "items": [
+            "Video Editing",
+            "Short-Form Content",
+            "Visual Storytelling",
+            "Content Preparation",
+            "Project Coordination",
+            "Workflow Management"
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "safdar-ali",
+      "name": "Safdar Ali",
+      "role": "Social Media Manager",
+      "group": "Community",
+      "bio": "Focuses on coordinating the team’s social presence and keeping content organised across major platforms.",
+      "profileSummary": "I coordinate Sixora’s social media presence and help keep content organised across major platforms.",
+      "profilePath": "/team/safdar-ali.html",
+      "avatarClass": "avatar-6",
+      "avatarHasPhoto": false,
+      "sortOrder": 6,
+      "published": true,
+      "skillGroups": [
+        {
+          "title": "Areas of focus",
+          "items": [
+            "Social Media Management",
+            "Content Scheduling",
+            "Platform Coordination",
+            "Community Engagement",
+            "Post Planning",
+            "Digital Promotion"
+          ]
+        }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "slug": "dawn-public-school",
+      "title": "Dawn Public School",
+      "category": "Education · Website",
+      "status": "Live project",
+      "description": "A school website project focused on presenting the institution online with a clear, welcoming digital experience.",
+      "tags": [
+        "Web Design",
+        "Frontend",
+        "Publishing"
+      ],
+      "note": "Website project by Sixora",
+      "url": "https://dawn-public-school.hatchable.site",
+      "sortOrder": 1,
+      "published": true
+    },
+    {
+      "slug": "sixora-technologies",
+      "title": "Sixora Technologies",
+      "category": "Brand · Portfolio",
+      "status": "Team project",
+      "description": "Our own team portfolio, bringing together our identity, capabilities, services and individual founder profiles.",
+      "tags": [
+        "UI Design",
+        "Motion",
+        "Responsive"
+      ],
+      "note": "Designed and developed in-house",
+      "url": "https://sixora-technologies.netlify.app",
+      "sortOrder": 2,
+      "published": true
+    },
+    {
+      "slug": "silent-growth",
+      "title": "Silent Growth",
+      "category": "Creative · Digital Media",
+      "status": "Content project",
+      "description": "A motivational short-form content project exploring self-improvement, mindset and personal growth.",
+      "tags": [
+        "Video Editing",
+        "Storytelling",
+        "Content"
+      ],
+      "note": "Creative project by the team",
+      "url": "",
+      "sortOrder": 3,
+      "published": true
+    }
+  ]
+}

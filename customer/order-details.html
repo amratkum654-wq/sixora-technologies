@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Order Details — Sixora Technologies</title>
+  <meta name="robots" content="noindex,nofollow">
+  <link rel="stylesheet" href="customer.css">
+  <link rel="icon" href="../favicon.svg">
+</head>
+<body class="customer-dashboard">
+  <div data-dashboard-app data-page="order-details">
+    <div data-page-slot>
+      <div data-order-details>
+        <p class="notice" data-order-detail-state role="status" aria-live="polite">Loading order details…</p>
+        <div data-order-detail-content hidden>
+          <section class="page-heading">
+            <div><span class="section-kicker">ORDER <span data-order-number></span></span><h1 data-order-title></h1><p>Submitted <span data-order-submitted></span></p></div>
+            <a class="secondary-button" href="orders.html">← Back to orders</a>
+          </section>
+          <div class="dashboard-grid">
+            <article class="panel">
+              <div class="panel-heading"><h2>Project information</h2><span class="status" data-order-status></span></div>
+              <p><strong>Service:</strong> <span data-order-service></span></p>
+              <p><strong>Budget:</strong> <span data-order-budget></span></p>
+              <p><strong>Deadline:</strong> <span data-order-deadline></span></p>
+              <p><strong>Priority:</strong> <span data-order-priority></span></p>
+              <p><strong>Reference URL:</strong> <a data-order-reference target="_blank" rel="noopener noreferrer"></a></p>
+              <h3>Description</h3><p data-order-description></p>
+              <h3>Required features</h3><p data-order-requirements></p>
+              <p data-other-idea-row hidden><strong>Additional idea:</strong> <span data-other-idea></span></p>
+              <h3>Attachments</h3><ul class="attachment-list" data-order-attachments></ul>
+            </article>
+            <aside class="panel">
+              <div class="panel-heading"><h2>Status history</h2></div>
+              <div class="timeline" data-order-timeline></div>
+            </aside>
+          </div>
+          <div class="dashboard-grid dashboard-grid-spaced">
+            <article class="panel">
+              <h2>Quotation &amp; delivery</h2>
+              <p><strong>Assigned founder:</strong> <span data-order-founder></span></p>
+              <p><strong>Quotation:</strong> <span data-order-quotation></span></p>
+              <p><strong>Details:</strong> <span data-order-quotation-details></span></p>
+              <p><strong>Expected completion:</strong> <span data-order-completion></span></p>
+              <p><strong>Your response:</strong> <span data-order-quote-response></span></p>
+              <div class="form-actions" data-quote-actions hidden>
+                <button class="primary-button" type="button" data-quote-response="Accepted">Accept quotation</button>
+                <button class="secondary-button" type="button" data-quote-response="Declined">Decline quotation</button>
+              </div>
+            </article>
+            <article class="panel">
+              <h2>Latest update</h2>
+              <p><strong>Last updated:</strong> <span data-order-updated></span></p>
+              <a class="secondary-button" data-order-messages href="messages.html">Open project messages</a>
+            </article>
+          </div>
+          <p class="notice" data-order-action-status role="status" aria-live="polite" hidden></p>
+        </div>
+      </div>
+      <p class="notice notice-error" data-page-error role="alert" hidden></p>
+    </div>
+  </div>
+  <script src="supabase-config.js"></script>
+  <script src="services.js"></script>
+  <script src="dashboard.js" defer></script>
+</body>
+</html>

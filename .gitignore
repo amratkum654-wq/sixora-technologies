@@ -1,0 +1,38 @@
+# Dependencies and build output
+node_modules/
+dist/
+.netlify/
+.cache/
+.tmp/
+coverage/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+secrets/
+private/
+
+# Local editor / OS files
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+.idea/
+*.swp
+*.swo
+
+# Supabase local runtime state
+.supabase/
+
+.mcp.json

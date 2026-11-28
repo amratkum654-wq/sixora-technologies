@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Verify Email — Sixora Technologies</title>
+  <meta name="robots" content="noindex,nofollow">
+  <link rel="stylesheet" href="customer.css">
+  <link rel="icon" href="../favicon.svg">
+</head>
+<body class="auth-page" data-auth-page="verify">
+  <main class="auth-card">
+    <a class="dashboard-brand" href="../index.html"><img src="../sixora-logo-lockup.webp" alt="Sixora Technologies"></a>
+    <span class="section-kicker">EMAIL VERIFICATION</span>
+    <h1>Check your inbox</h1>
+    <p>Enter the six-digit code sent to <strong data-verify-email>your email address</strong>. Use the latest code if you requested a resend. Do not follow an email link.</p>
+    <form data-verify-form>
+      <label for="verification-code">One-time verification code</label>
+      <input id="verification-code" name="token" type="text" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{6}" minlength="6" maxlength="6" required aria-describedby="code-help">
+      <small id="code-help">Use the six-digit code from your email. You can paste the complete code here.</small>
+      <button class="primary-button" type="submit">Verify and continue</button>
+      <p class="notice" data-verify-status role="status" aria-live="polite" hidden></p>
+    </form>
+    <div class="auth-links" style="margin-top:14px">
+      <button class="text-button" type="button" data-resend disabled>Resend code <span data-resend-countdown></span></button>
+      <a href="login.html">Back to login</a>
+    </div>
+  </main>
+  <script src="supabase-config.js"></script>
+  <script src="services.js"></script>
+  <script src="auth.js" defer></script>
+</body>
+</html>

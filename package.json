@@ -1,0 +1,15 @@
+{
+  "name": "sixora-technologies",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node --check script.js && node --check public-auth.js && node --check customer/services.js && node --check customer/auth.js && node --check customer/dashboard.js && node --check customer/project.js && node --check founder/founder.js",
+    "dev": "npm run build && node scripts/preview.mjs",
+    "preview": "node scripts/preview.mjs",
+    "test": "npm run check && npm run build"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

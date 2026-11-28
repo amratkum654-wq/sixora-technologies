@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>New Project — Sixora Technologies</title>
+  <meta name="robots" content="noindex,nofollow">
+  <link rel="stylesheet" href="customer.css">
+  <link rel="icon" href="../favicon.svg">
+</head>
+<body class="customer-dashboard">
+  <div data-dashboard-app data-page="new-project">
+    <div data-page-slot>
+      <section class="page-heading">
+        <div>
+          <span class="section-kicker">PROJECT REQUEST</span>
+          <h1>Tell us what you need</h1>
+          <p>Submit project requests securely from your verified customer account.</p>
+        </div>
+      </section>
+
+      <section class="panel">
+        <form class="project-request-form form-grid" data-project-request novalidate>
+          <fieldset class="project-stage form-grid" data-project-stage>
+            <legend class="section-kicker">1 / PROJECT DETAILS</legend>
+            <div class="form-field">
+              <label for="project-title">Project title *</label>
+              <input id="project-title" name="title" minlength="2" maxlength="120" required>
+            </div>
+            <div class="form-field">
+              <label for="service-category">Service category *</label>
+              <select id="service-category" name="service_category" required>
+                <option value="" selected disabled>Select a service</option>
+                <option>Website Development</option>
+                <option>Mobile App Development</option>
+                <option>Graphic Designing</option>
+                <option>Video Editing</option>
+                <option>Bot Development</option>
+                <option>AI &amp; Automation</option>
+                <option>UI/UX Design</option>
+                <option>Custom Software</option>
+                <option>Other / I Have a New Idea</option>
+              </select>
+            </div>
+            <div class="form-field full">
+              <label for="project-description">Project description *</label>
+              <textarea id="project-description" name="description" minlength="20" maxlength="3000" required></textarea>
+            </div>
+            <div class="form-field full">
+              <label for="required-features">Required features *</label>
+              <textarea id="required-features" name="requirements" minlength="10" maxlength="5000" required></textarea>
+            </div>
+            <div class="form-field">
+              <label for="reference-url">Reference URL</label>
+              <input id="reference-url" name="reference_url" type="url" maxlength="2048" placeholder="https://example.com">
+            </div>
+            <div class="form-field">
+              <label for="budget">Budget range *</label>
+              <select id="budget" name="budget_range" required>
+                <option value="" selected disabled>Select a budget</option>
+                <option>Under $500</option>
+                <option>$500–$1,500</option>
+                <option>$1,500–$5,000</option>
+                <option>$5,000–$10,000</option>
+                <option>$10,000+</option>
+                <option>Need guidance</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="deadline">Expected deadline *</label>
+              <input id="deadline" name="deadline" type="date" required>
+            </div>
+            <div class="form-field">
+              <label for="priority">Project priority *</label>
+              <select id="priority" name="priority" required>
+                <option value="" selected disabled>Select a priority</option>
+                <option>Low</option>
+                <option>Normal</option>
+                <option>High</option>
+                <option>Urgent</option>
+              </select>
+            </div>
+            <div class="form-field full other-field" data-other-field hidden>
+              <label for="other-idea">Explain your idea *</label>
+              <textarea id="other-idea" name="other_idea" minlength="10" maxlength="3000"></textarea>
+            </div>
+            <div class="form-field full">
+              <label for="attachments">File attachments</label>
+              <div class="upload-zone" data-upload-zone>
+                <strong>Choose files or drag them here</strong><br>
+                <small>JPEG, PNG, WebP, PDF, DOC, DOCX, MP4 or WebM · 25 MB per file</small><br>
+                <input id="attachments" name="attachments" type="file" multiple accept=".jpg,.jpeg,.png,.webp,.pdf,.doc,.docx,.mp4,.webm">
+              </div>
+              <div class="attachment-list" data-attachment-list></div>
+              <p class="notice notice-error" data-attachment-status role="alert" hidden></p>
+            </div>
+            <div class="form-field full form-actions">
+              <button class="primary-button" type="button" data-next-to-contact>Continue to your details</button>
+            </div>
+          </fieldset>
+
+          <fieldset class="project-stage form-grid" data-contact-stage hidden disabled>
+            <legend class="section-kicker">2 / YOUR CONTACT DETAILS</legend>
+            <div class="form-field">
+              <label for="contact-name">Full name *</label>
+              <input id="contact-name" name="full_name" autocomplete="name" maxlength="120" required>
+            </div>
+            <div class="form-field">
+              <label for="contact-email">Email address *</label>
+              <input id="contact-email" name="email" type="email" autocomplete="email" maxlength="320" required>
+            </div>
+            <div class="form-field">
+              <label for="contact-phone">Phone number <span>(optional)</span></label>
+              <input id="contact-phone" name="phone" type="tel" autocomplete="tel" maxlength="40">
+            </div>
+            <div class="form-field">
+              <label for="contact-country">Country *</label>
+              <input id="contact-country" name="country" autocomplete="country-name" maxlength="100" required>
+            </div>
+            <div class="form-field">
+              <label for="contact-city">City *</label>
+              <input id="contact-city" name="city" autocomplete="address-level2" maxlength="100" required>
+            </div>
+            <div class="form-field full form-actions">
+              <button class="secondary-button" type="button" data-back-to-project>Back to project</button>
+              <button class="primary-button" type="button" data-review-project>Review request</button>
+            </div>
+          </fieldset>
+
+          <section class="project-stage" data-review-stage hidden>
+            <h2>3 / Review your request</h2>
+            <dl class="review-list" data-project-review></dl>
+            <div class="form-actions">
+              <button class="secondary-button" type="button" data-back-to-contact>Edit details</button>
+              <button class="primary-button" type="button" data-submit-authenticated>Submit project</button>
+            </div>
+            <p class="notice" data-project-status role="status" aria-live="polite" hidden></p>
+          </section>
+        </form>
+
+        <section class="confirmation" data-project-confirmation hidden aria-live="polite">
+          <div class="profile-avatar confirmation-mark" aria-hidden="true">✓</div>
+          <h2>Project request saved</h2>
+          <p data-confirmation-message></p>
+          <dl class="review-list" data-confirmation-details></dl>
+          <p class="notice notice-error" data-attachment-failures role="alert" hidden></p>
+          <div class="form-actions">
+            <a class="secondary-button" data-order-link href="dashboard.html">View order details</a>
+            <a class="primary-button" href="dashboard.html">Go to dashboard</a>
+          </div>
+        </section>
+      </section>
+    </div>
+  </div>
+  <script src="supabase-config.js"></script>
+  <script src="services.js"></script>
+  <script src="dashboard.js" defer></script>
+  <script src="project.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Founder Workspace — Sixora Technologies</title>
+  <meta name="robots" content="noindex,nofollow">
+  <link rel="stylesheet" href="../customer/customer.css">
+  <link rel="icon" href="../favicon.svg">
+</head>
+<body class="customer-dashboard">
+  <main class="dashboard-content founder-content" data-founder-app>
+    <header class="founder-header">
+      <a class="dashboard-brand" href="../index.html"><img src="../sixora-logo-lockup.webp" alt="Sixora Technologies"></a>
+      <div class="topbar-actions"><span data-founder-identity></span><button class="secondary-button" type="button" data-founder-sign-out>Sign out</button></div>
+    </header>
+    <h1>Founder workspace</h1>
+    <p class="notice" data-founder-status role="status" aria-live="polite">Checking founder authorization…</p>
+
+    <div data-founder-content hidden>
+      <div class="founder-tabs" role="tablist" aria-label="Founder workspace sections">
+        <button class="filter-button active" type="button" data-founder-tab="overview" aria-selected="true">Overview</button>
+        <button class="filter-button" type="button" data-founder-tab="ideas" aria-selected="false">Ideas &amp; Suggestions</button>
+        <button class="filter-button" type="button" data-founder-tab="customers" aria-selected="false">Customer Directory</button>
+        <button class="filter-button" type="button" data-founder-tab="orders" aria-selected="false">Customer Orders</button>
+        <button class="filter-button" type="button" data-founder-tab="support" aria-selected="false">Support tickets</button>
+        <button class="filter-button" type="button" data-founder-tab="content" aria-selected="false">Content Studio</button>
+      </div>
+
+      <section data-founder-section="overview">
+        <div class="dashboard-grid">
+          <article class="panel"><h2>Ideas inbox</h2><strong data-founder-overview-ideas>0</strong><p>Submitted ideas awaiting founder review</p></article>
+          <article class="panel"><h2>Customers</h2><strong data-founder-overview-customers>0</strong><p>Registered customer profiles</p></article>
+          <article class="panel"><h2>New orders</h2><strong data-founder-overview-new-orders>0</strong><p>Customer project requests</p></article>
+          <article class="panel"><h2>Active orders</h2><strong data-founder-overview-active-orders>0</strong><p>Projects currently being worked on</p></article>
+          <article class="panel"><h2>Completed</h2><strong data-founder-overview-completed>0</strong><p>Completed customer projects</p></article>
+          <article class="panel"><h2>Open support</h2><strong data-founder-overview-support>0</strong><p>Support tickets not yet resolved</p></article>
+        </div>
+      </section>
+
+      <section data-founder-section="ideas" hidden>
+        <div class="panel">
+          <div class="panel-heading"><h2>Ideas &amp; Suggestions</h2></div>
+          <div class="order-table-wrap"><table class="order-table">
+            <thead><tr><th scope="col">Submitted</th><th scope="col">Category</th><th scope="col">Thought</th><th scope="col">Contact</th><th scope="col">Status</th><th scope="col">Action</th></tr></thead>
+            <tbody data-founder-idea-list><tr><td colspan="6"><p class="loading-state">Loading ideas…</p></td></tr></tbody>
+          </table></div>
+          <div class="form-actions"><button class="secondary-button" type="button" data-founder-idea-more hidden>Load more ideas</button></div>
+        </div>
+      </section>
+
+      <section data-founder-section="customers" hidden>
+        <div class="panel">
+          <div class="panel-heading"><h2>Customer Directory</h2></div>
+          <div class="order-table-wrap"><table class="order-table">
+            <thead><tr><th scope="col">Customer</th><th scope="col">Email</th><th scope="col">Phone</th><th scope="col">Location</th><th scope="col">Registered</th></tr></thead>
+            <tbody data-founder-customer-list><tr><td colspan="5"><p class="loading-state">Loading customers…</p></td></tr></tbody>
+          </table></div>
+        </div>
+      </section>
+
+      <section data-founder-section="orders" hidden>
+        <div class="panel">
+          <div class="toolbar">
+            <label class="visually-hidden" for="founder-order-search">Search orders</label>
+            <input class="search-input" id="founder-order-search" type="search" data-founder-order-search placeholder="Search order number, title, email…">
+            <label class="visually-hidden" for="founder-order-status">Filter orders</label>
+            <select class="sort-select" id="founder-order-status" data-founder-order-status>
+              <option value="">All statuses</option>
+              <option>New Request</option><option>Under Review</option><option>Need More Information</option>
+              <option>Quotation Sent</option><option>Awaiting Approval</option><option>In Progress</option>
+              <option>Review/Revision</option><option>Completed</option><option>Cancelled</option>
+            </select>
+            <label class="visually-hidden" for="founder-date-from">Submitted from</label>
+            <input class="sort-select" id="founder-date-from" data-founder-date-from type="date" aria-label="Submitted from date">
+            <label class="visually-hidden" for="founder-date-to">Submitted through</label>
+            <input class="sort-select" id="founder-date-to" data-founder-date-to type="date" aria-label="Submitted through date">
+            <button class="secondary-button" type="button" data-founder-refresh>Refresh</button>
+          </div>
+          <div class="order-table-wrap"><table class="order-table">
+            <thead><tr><th scope="col">Order</th><th scope="col">Project</th><th scope="col">Customer</th><th scope="col">Status</th><th scope="col">Submitted</th><th scope="col">Open</th></tr></thead>
+            <tbody data-founder-order-list><tr><td colspan="6"><p class="loading-state">Loading orders…</p></td></tr></tbody>
+          </table></div>
+          <div class="form-actions"><button class="secondary-button" type="button" data-founder-order-more hidden>Load more orders</button></div>
+        </div>
+
+        <section class="panel founder-detail" data-founder-order-detail hidden>
+          <div class="page-heading">
+            <div><span class="section-kicker">ORDER <span data-founder-detail-number></span></span><h2 data-founder-detail-title></h2></div>
+            <button class="secondary-button" type="button" data-founder-close-order>Close details</button>
+          </div>
+          <div class="dashboard-grid">
+            <article>
+              <h3>Customer</h3>
+              <p data-founder-customer></p>
+              <h3>Project request</h3>
+              <p><strong>Service:</strong> <span data-founder-service></span></p>
+              <p><strong>Budget:</strong> <span data-founder-budget></span></p>
+              <p><strong>Deadline:</strong> <span data-founder-deadline></span></p>
+              <p><strong>Priority:</strong> <span data-founder-priority></span></p>
+              <p><strong>Description:</strong></p><p data-founder-description></p>
+              <p><strong>Requirements:</strong></p><p data-founder-requirements></p>
+              <ul class="attachment-list" data-founder-attachments></ul>
+              <h3>Status history</h3><div class="timeline" data-founder-history></div>
+            </article>
+            <div>
+              <form class="form-grid" data-founder-order-form>
+                <div class="form-field"><label for="founder-order-state">Status</label>
+                  <select id="founder-order-state" name="status">
+                    <option>New Request</option><option>Under Review</option><option>Need More Information</option>
+                    <option>Quotation Sent</option><option>Awaiting Approval</option><option>In Progress</option>
+                    <option>Review/Revision</option><option>Completed</option><option>Cancelled</option>
+                  </select>
+                </div>
+                <div class="form-field"><label for="founder-order-assignee">Assigned founder</label><select id="founder-order-assignee" name="assigned_founder_id"></select></div>
+                <div class="form-field full"><button class="primary-button" type="submit">Save order updates</button></div>
+              </form>
+              <form class="form-grid founder-quote-form" data-founder-quote-form>
+                <h3 class="form-field full">Send quotation</h3>
+                <div class="form-field"><label for="founder-quote-amount">Amount *</label><input id="founder-quote-amount" name="quotation_amount" type="number" min="0" max="9999999999.99" step="0.01" required></div>
+                <div class="form-field"><label for="founder-quote-currency">Currency *</label><input id="founder-quote-currency" name="quotation_currency" value="USD" pattern="[A-Za-z]{3}" maxlength="3" required></div>
+                <div class="form-field"><label for="founder-quote-date">Expected completion</label><input id="founder-quote-date" name="expected_completion_date" type="date"></div>
+                <div class="form-field full"><label for="founder-quote-details">Quotation details</label><textarea id="founder-quote-details" name="quotation_details" maxlength="5000"></textarea></div>
+                <div class="form-field full"><button class="primary-button" type="submit">Send quotation for customer approval</button></div>
+              </form>
+              <div class="panel">
+                <div class="panel-heading"><h3>Customer messages</h3></div>
+                <div class="message-history founder-message-history" data-founder-message-history></div>
+                <form class="message-composer" data-founder-message-form>
+                  <label class="visually-hidden" for="founder-message">Reply to customer</label>
+                  <textarea class="message-input" id="founder-message" name="message" maxlength="5000" rows="2" required></textarea>
+                  <button class="primary-button" type="submit">Send</button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </section>
+      </section>
+
+      <section data-founder-section="support" hidden>
+        <div class="dashboard-grid">
+          <article class="panel"><div class="panel-heading"><h2>Support tickets</h2></div><ul class="support-list" data-founder-ticket-list><li class="loading-state">Loading support tickets…</li></ul></article>
+          <article class="panel" data-founder-ticket-detail hidden>
+            <div class="panel-heading"><div><h2 data-founder-ticket-title></h2><small data-founder-ticket-customer></small></div></div>
+            <label for="founder-ticket-status">Ticket status</label>
+            <select class="sort-select" id="founder-ticket-status" data-founder-ticket-status>
+              <option>Open</option><option>In Progress</option><option>Waiting for Customer</option><option>Resolved</option><option>Closed</option>
+            </select>
+            <button class="secondary-button" type="button" data-founder-ticket-save-status>Update status</button>
+            <div class="message-history" data-founder-ticket-messages></div>
+            <form class="message-composer" data-founder-ticket-reply>
+              <label class="visually-hidden" for="founder-ticket-reply">Reply to support ticket</label>
+              <textarea class="message-input" id="founder-ticket-reply" name="message" maxlength="5000" rows="2" required></textarea>
+              <button class="primary-button" type="submit">Send reply</button>
+            </form>
+          </article>
+        </div>
+      </section>
+
+      <section data-founder-section="content" hidden>
+        <div class="panel">
+          <div class="panel-heading"><h2>Portfolio Content Studio</h2></div>
+          <p>Publish the current <code>data/portfolio.json</code> through the founder-only Supabase Edge Function. This commits the file to the <code>main</code> branch and triggers the configured static deployment.</p>
+          <div class="form-actions">
+            <button class="primary-button" type="button" data-founder-save-content>Save current portfolio JSON</button>
+            <a class="secondary-button" href="https://github.com/muhammadanwarabbas2899-tech/team-portfolio/edit/main/data/portfolio.json" target="_blank" rel="noopener">Edit JSON on GitHub ↗</a>
+            <a class="secondary-button" href="/admin.html">Open Content Studio</a>
+          </div>
+          <p class="notice" data-founder-content-status role="status" aria-live="polite" hidden></p>
+        </div>
+      </section>
+    </div>
+    <p class="notice notice-error" data-founder-error role="alert" hidden></p>
+  </main>
+  <script src="../customer/supabase-config.js"></script>
+  <script src="../customer/services.js"></script>
+  <script src="founder.js" defer></script>
+</body>
+</html>

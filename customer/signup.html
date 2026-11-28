@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Create Account — Sixora Technologies</title>
+  <meta name="robots" content="noindex,nofollow">
+  <link rel="stylesheet" href="customer.css">
+  <link rel="icon" href="../favicon.svg">
+</head>
+<body class="auth-page" data-auth-page="signup">
+  <main class="auth-card">
+    <a class="dashboard-brand" href="../index.html"><img src="../sixora-logo-lockup.webp" alt="Sixora Technologies"></a>
+    <span class="section-kicker">NEW CUSTOMER</span>
+    <h1>Create your account</h1>
+    <p>Create an account with a password, then verify it using the one-time code sent by email.</p>
+    <form data-auth-form>
+      <label for="signup-name">Full name</label>
+      <input id="signup-name" name="full_name" autocomplete="name" maxlength="120" required>
+      <label for="signup-email">Email address</label>
+      <input id="signup-email" name="email" type="email" autocomplete="email" maxlength="320" required>
+      <label for="signup-password">Password</label>
+      <input id="signup-password" name="password" type="password" autocomplete="new-password" minlength="6" maxlength="72" required>
+      <label for="signup-confirm-password">Confirm password</label>
+      <input id="signup-confirm-password" name="confirm_password" type="password" autocomplete="new-password" minlength="6" maxlength="72" required>
+      <label for="signup-phone">Phone number <span>(optional)</span></label>
+      <input id="signup-phone" name="phone" type="tel" autocomplete="tel" maxlength="40">
+      <label for="signup-country">Country</label>
+      <input id="signup-country" name="country" autocomplete="country-name" maxlength="100" required>
+      <label for="signup-city">City</label>
+      <input id="signup-city" name="city" autocomplete="address-level2" maxlength="100" required>
+      <button class="primary-button" type="submit">Create account</button>
+      <p class="notice" data-auth-status role="status" aria-live="polite" hidden></p>
+    </form>
+    <div class="auth-links" style="margin-top:14px">
+      <span>Already registered?</span>
+      <a href="login.html">Sign in</a>
+    </div>
+  </main>
+  <script src="supabase-config.js"></script>
+  <script src="services.js"></script>
+  <script src="auth.js" defer></script>
+</body>
+</html>

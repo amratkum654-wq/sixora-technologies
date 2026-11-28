@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Messages — Sixora Technologies</title>
+  <meta name="robots" content="noindex,nofollow">
+  <link rel="stylesheet" href="customer.css">
+  <link rel="icon" href="../favicon.svg">
+</head>
+<body class="customer-dashboard">
+  <div data-dashboard-app data-page="messages">
+    <div data-page-slot>
+      <section class="page-heading"><div><span class="section-kicker">COMMUNICATION</span><h1>Messages</h1><p>Send and receive messages about your projects.</p></div></section>
+      <section class="panel">
+        <div class="toolbar">
+          <label for="message-order">Project conversation</label>
+          <select class="sort-select" id="message-order" data-message-order><option value="">Loading your orders…</option></select>
+        </div>
+        <div class="message-layout">
+          <section class="message-panel">
+            <header class="message-header"><strong data-message-heading>Select a project</strong><br><small>Messages are visible to you and authorized Sixora founders.</small></header>
+            <div class="message-history" data-message-history aria-live="polite"><p class="loading-state">Select a project to view its messages.</p></div>
+            <form class="message-composer" data-message-composer>
+              <label class="visually-hidden" for="message-body">Write a message</label>
+              <textarea class="message-input" id="message-body" name="message" maxlength="5000" rows="2" placeholder="Write a message…" required></textarea>
+              <button class="primary-button" type="submit">Send</button>
+            </form>
+          </section>
+        </div>
+        <p class="notice" data-message-status role="status" aria-live="polite" hidden></p>
+      </section>
+      <p class="notice notice-error" data-page-error role="alert" hidden></p>
+    </div>
+  </div>
+  <script src="supabase-config.js"></script>
+  <script src="services.js"></script>
+  <script src="dashboard.js" defer></script>
+</body>
+</html>

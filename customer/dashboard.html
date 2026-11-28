@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Customer Dashboard — Sixora Technologies</title>
+  <meta name="robots" content="noindex,nofollow">
+  <link rel="icon" href="../favicon.svg">
+  <link rel="stylesheet" href="customer.css">
+</head>
+<body class="customer-dashboard">
+  <div data-dashboard-app data-page="dashboard">
+    <div data-page-slot>
+      <section class="page-heading">
+        <div><span class="section-kicker">CUSTOMER CENTER</span><h1>Dashboard overview</h1><p>Track your projects, requests and team updates.</p></div>
+        <a class="primary-button" href="new-project.html">＋ Start a project</a>
+      </section>
+      <div class="stats-grid" data-overview-stats aria-busy="true">
+        <article class="stat-card"><span>Total projects</span><strong data-total-projects>—</strong><small>All requests</small></article>
+        <article class="stat-card"><span>Pending requests</span><strong data-pending-projects>—</strong><small>Awaiting an update</small></article>
+        <article class="stat-card"><span>In progress</span><strong data-in-progress-projects>—</strong><small>Active delivery</small></article>
+        <article class="stat-card"><span>Completed</span><strong data-completed-projects>—</strong><small>Delivered projects</small></article>
+      </div>
+      <div class="dashboard-grid">
+        <article class="panel">
+          <div class="panel-heading"><h2>Recent orders</h2><a href="orders.html">View all</a></div>
+          <div class="order-table-wrap"><table class="order-table">
+            <thead><tr><th scope="col">Order</th><th scope="col">Project</th><th scope="col">Status</th><th scope="col">Updated</th></tr></thead>
+            <tbody data-recent-orders><tr><td colspan="4"><p class="loading-state">Loading your orders…</p></td></tr></tbody>
+          </table></div>
+        </article>
+        <aside class="panel">
+          <div class="panel-heading"><h2>Quick actions</h2></div>
+          <div class="quick-actions">
+            <a href="new-project.html">＋ New request</a>
+            <a href="messages.html">◌ Messages</a>
+            <a href="profile.html">○ Edit profile</a>
+            <a href="support.html">? Get support</a>
+          </div>
+          <p class="unread-summary">Unread notifications: <strong data-unread-count>—</strong></p>
+        </aside>
+      </div>
+      <div class="dashboard-grid dashboard-grid-spaced">
+        <article class="panel"><div class="panel-heading"><h2>Recent activity</h2></div><ul class="activity-list" data-recent-activity><li class="loading-state">Loading activity…</li></ul></article>
+        <article class="panel"><div class="panel-heading"><h2>Getting started</h2></div><div class="empty-state">Submit a project request and the Sixora team will follow up through your portal.</div></article>
+      </div>
+      <p class="notice notice-error" data-page-error role="alert" hidden></p>
+    </div>
+  </div>
+  <script src="supabase-config.js"></script>
+  <script src="services.js"></script>
+  <script src="dashboard.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Notifications — Sixora Technologies</title>
+  <meta name="robots" content="noindex,nofollow">
+  <link rel="stylesheet" href="customer.css">
+  <link rel="icon" href="../favicon.svg">
+</head>
+<body class="customer-dashboard">
+  <div data-dashboard-app data-page="notifications">
+    <div data-page-slot>
+      <section class="page-heading"><div><span class="section-kicker">UPDATES</span><h1>Notifications</h1><p>Project and account updates for your customer account.</p></div></section>
+      <section class="panel">
+        <ul class="notification-list" data-notification-list><li class="loading-state">Loading your notifications…</li></ul>
+      </section>
+      <p class="notice" data-notification-status role="status" aria-live="polite" hidden></p>
+      <p class="notice notice-error" data-page-error role="alert" hidden></p>
+    </div>
+  </div>
+  <script src="supabase-config.js"></script>
+  <script src="services.js"></script>
+  <script src="dashboard.js" defer></script>
+</body>
+</html>

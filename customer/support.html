@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Help &amp; Support — Sixora Technologies</title>
+  <meta name="robots" content="noindex,nofollow">
+  <link rel="stylesheet" href="customer.css">
+  <link rel="icon" href="../favicon.svg">
+</head>
+<body class="customer-dashboard">
+  <div data-dashboard-app data-page="support">
+    <div data-page-slot>
+      <section class="page-heading"><div><span class="section-kicker">SUPPORT CENTER</span><h1>Help &amp; Support</h1><p>Create a support request and follow its replies here.</p></div></section>
+      <div class="support-grid">
+        <article class="panel">
+          <div class="panel-heading"><h2>Your support tickets</h2></div>
+          <ul class="support-list" data-support-tickets><li class="loading-state">Loading your tickets…</li></ul>
+        </article>
+        <article class="panel">
+          <div class="panel-heading"><h2>Open a support ticket</h2></div>
+          <form class="form-grid" data-support-form>
+            <div class="form-field full"><label for="support-subject">Subject *</label><input id="support-subject" name="subject" minlength="3" maxlength="160" required></div>
+            <div class="form-field full"><label for="support-topic">Topic *</label>
+              <select id="support-topic" name="topic" required><option>General Inquiry</option><option>Report a Problem</option><option>Order Assistance</option></select>
+            </div>
+            <div class="form-field full"><label for="support-message">Message *</label><textarea id="support-message" name="message" minlength="10" maxlength="5000" required></textarea></div>
+            <div class="form-field full form-actions"><button class="primary-button" type="submit">Create ticket</button></div>
+          </form>
+        </article>
+      </div>
+      <section class="panel support-thread-panel" data-support-thread hidden>
+        <div class="panel-heading"><div><h2 data-support-thread-title></h2><small data-support-thread-status></small></div></div>
+        <div class="message-history" data-support-history aria-live="polite"></div>
+        <form class="message-composer" data-support-reply>
+          <label class="visually-hidden" for="support-reply">Reply to support</label>
+          <textarea class="message-input" id="support-reply" name="message" maxlength="5000" rows="2" required placeholder="Write a reply…"></textarea>
+          <button class="primary-button" type="submit">Send reply</button>
+        </form>
+      </section>
+      <p class="notice" data-support-status role="status" aria-live="polite" hidden></p>
+      <p class="notice notice-error" data-page-error role="alert" hidden></p>
+    </div>
+  </div>
+  <script src="supabase-config.js"></script>
+  <script src="services.js"></script>
+  <script src="dashboard.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Customer Login — Sixora Technologies</title>
+  <meta name="robots" content="noindex,nofollow">
+  <link rel="stylesheet" href="customer.css">
+  <link rel="icon" href="../favicon.svg">
+</head>
+<body class="auth-page" data-auth-page="login">
+  <main class="auth-card">
+    <a class="dashboard-brand" href="../index.html"><img src="../sixora-logo-lockup.webp" alt="Sixora Technologies"></a>
+    <span class="section-kicker">CUSTOMER PORTAL</span>
+    <h1>Welcome back</h1>
+    <p>Sign in with your email and password.</p>
+    <form data-auth-form>
+      <label for="login-email">Email address</label>
+      <input id="login-email" name="email" type="email" autocomplete="email" maxlength="320" required>
+      <label for="login-password">Password</label>
+      <input id="login-password" name="password" type="password" autocomplete="current-password" maxlength="72" required>
+      <button class="primary-button" type="submit">Sign in</button>
+      <p class="notice" data-auth-status role="status" aria-live="polite" hidden></p>
+      <button class="text-button" type="button" data-login-resend>Resend verification code</button>
+      <small>Enter your email above. If you have not verified it, you can request a new code.</small>
+    </form>
+    <div class="auth-links" style="margin-top:14px">
+      <a href="../index.html">Back to website</a>
+      <a href="signup.html">Create account</a>
+    </div>
+  </main>
+  <script src="supabase-config.js"></script>
+  <script src="services.js"></script>
+  <script src="auth.js" defer></script>
+</body>
+</html>

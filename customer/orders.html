@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Orders — Sixora Technologies</title>
+  <meta name="robots" content="noindex,nofollow">
+  <link rel="stylesheet" href="customer.css">
+  <link rel="icon" href="../favicon.svg">
+</head>
+<body class="customer-dashboard">
+  <div data-dashboard-app data-page="orders">
+    <div data-page-slot>
+      <section class="page-heading"><div><span class="section-kicker">PROJECT MANAGEMENT</span><h1>My Orders</h1><p>Search and review your project requests.</p></div></section>
+      <section class="panel" data-orders>
+        <div class="toolbar">
+          <label class="visually-hidden" for="order-search">Search orders</label>
+          <input class="search-input" id="order-search" type="search" data-order-search placeholder="Search your orders…">
+          <label class="visually-hidden" for="order-filter">Filter by status</label>
+          <select class="sort-select" id="order-filter" data-order-filter>
+            <option value="">All statuses</option>
+            <option>New Request</option><option>Under Review</option><option>Need More Information</option>
+            <option>Quotation Sent</option><option>Awaiting Approval</option><option>In Progress</option>
+            <option>Review/Revision</option><option>Completed</option><option>Cancelled</option>
+          </select>
+          <label class="visually-hidden" for="order-sort">Sort orders</label>
+          <select class="sort-select" id="order-sort" data-order-sort><option value="newest">Newest first</option><option value="oldest">Oldest first</option></select>
+        </div>
+        <p class="notice" data-orders-status role="status" aria-live="polite" hidden></p>
+        <div class="order-table-wrap">
+          <table class="order-table">
+            <caption class="visually-hidden">Your project orders</caption>
+            <thead><tr><th scope="col">Order ID</th><th scope="col">Project title</th><th scope="col">Service</th><th scope="col">Submitted</th><th scope="col">Status</th><th scope="col">Updated</th><th scope="col">Details</th></tr></thead>
+            <tbody data-order-results><tr><td colspan="7"><p class="loading-state">Loading your orders…</p></td></tr></tbody>
+          </table>
+        </div>
+        <div class="form-actions"><button class="secondary-button" type="button" data-load-more hidden>Load more</button></div>
+      </section>
+      <p class="notice notice-error" data-page-error role="alert" hidden></p>
+    </div>
+  </div>
+  <script src="supabase-config.js"></script>
+  <script src="services.js"></script>
+  <script src="dashboard.js" defer></script>
+</body>
+</html>

@@ -28,6 +28,9 @@
         /over_email_send_rate_limit|email rate limit exceeded/i.test(message))) {
       return 'Supabase has reached its email sending limit. No retry time was provided; wait before trying again. Repeated requests will not bypass the limit.';
     }
+    if (/550|only send testing emails|verify a domain|sender.*(not verified|not allowed)|domain.*(not verified|not authorized)|smtp.*(reject|fail)|error sending confirmation email/i.test(message)) {
+      return 'The email provider rejected this verification message. Check whether custom SMTP is enabled in Supabase Auth. If you are using Supabase built-in email service, its testing limits may restrict recipients and sending volume. For reliable customer delivery, configure an authorized SMTP provider and verified sender domain.';
+    }
     return fallback;
   }
 

@@ -416,10 +416,10 @@
           section.hidden = section.dataset.founderSection !== selected;
         });
       });
+    });
 
-      document.querySelector('[data-founder-idea-more]').addEventListener('click', () => {
-        loadIdeas(false).catch(error => setError(`Could not load more ideas: ${error.message}`));
-      });
+    document.querySelector('[data-founder-idea-more]').addEventListener('click', () => {
+      loadIdeas(false).catch(error => setError(`Could not load more ideas: ${error.message}`));
     });
 
     let searchTimer;

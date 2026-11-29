@@ -29,7 +29,7 @@
       return 'Supabase has reached its email sending limit. No retry time was provided; wait before trying again. Repeated requests will not bypass the limit.';
     }
     if (/550|only send testing emails|verify a domain|sender.*(not verified|not allowed)|domain.*(not verified|not authorized)|smtp.*(reject|fail)|error sending confirmation email/i.test(message)) {
-      return 'The email provider rejected this verification message. The SMTP connection may be present, but the sender is not authorized for this recipient. Resend’s testing sender only works for the Resend account email; customer delivery requires a verified sending domain and a matching From address.';
+      return 'The email provider rejected this verification message. Check whether custom SMTP is enabled in Supabase Auth. If you are using Supabase's built-in email service, its testing limits may restrict recipients and sending volume. For reliable customer delivery, configure an authorized SMTP provider and verified sender domain.';
     }
     return fallback;
   }
